@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Fondo de la página: degradado rosa pastel a lila */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Comic Sans MS', 'Trebuchet MS', cursive, sans-serif;
+  color: #8e2c6e;
+  background: linear-gradient(135deg, #ffd6ec, #f3d1ff 55%, #d6e4ff);
+}
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Marcador: píldora rosa fuerte con corazón */
+#hud {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+  padding: 6px 20px;
+  border: 3px solid #fff;
+  border-radius: 999px;
+  background: #ff4f9a;
+  box-shadow: 0 4px 12px rgba(255, 79, 154, 0.45);
+}
+
+#hud::before {
+  content: '♥ ';
+}
+
+/* Fondo del juego: ciruela con degradado rosado y estrellitas */
+canvas {
+  background-image:
+    radial-gradient(2px 2px at 40px 60px, #fff 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 150px 200px, #ffd6ec 50%, transparent 100%),
+    radial-gradient(2px 2px at 210px 90px, #fff 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 90px 170px, #f3d1ff 50%, transparent 100%),
+    linear-gradient(#2d0a3a, #7b2a73 70%, #b8467f);
+  background-size: 240px 240px, 240px 240px, 240px 240px, 240px 240px, 100% 100%;
+  border: 5px solid #fff;
+  border-radius: 20px;
+  box-shadow: 0 0 0 4px #ff8cc6, 0 8px 28px rgba(255, 79, 154, 0.5);
+}
+
+/* Texto de controles (último div del contenedor) */
+.game-container > div:last-child {
+  font-size: 14px;
+  color: #a2406f;
+}

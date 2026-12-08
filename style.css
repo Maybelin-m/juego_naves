@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Fondo de la página: morado oscuro con dos resplandores suaves */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Trebuchet MS', Verdana, sans-serif;
+  color: #e0e6ff;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(156, 39, 176, 0.35), transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(0, 188, 212, 0.25), transparent 45%),
+    #0b0720;
+}
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Marcador en forma de píldora */
+#hud {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4dd0e1;
+  letter-spacing: 1px;
+  padding: 6px 18px;
+  border: 2px solid #4dd0e1;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Fondo del juego: degradado espacial con estrellas (puntos blancos) */
+canvas {
+  background-image:
+    radial-gradient(1.5px 1.5px at 40px 60px, #fff 50%, transparent 100%),
+    radial-gradient(1px 1px at 150px 200px, #fff 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 210px 90px, #fff 50%, transparent 100%),
+    radial-gradient(1px 1px at 90px 170px, #cfd8ff 50%, transparent 100%),
+    linear-gradient(#050314, #1a0f3d);
+  background-size: 240px 240px, 240px 240px, 240px 240px, 240px 240px, 100% 100%;
+  border: 3px solid #7e57c2;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(126, 87, 194, 0.6);
+}
+
+/* Texto de controles (último div del contenedor) */
+.game-container > div:last-child {
+  font-size: 14px;
+  color: #9fa8da;
+}
